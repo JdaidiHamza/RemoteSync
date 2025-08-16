@@ -1,0 +1,101 @@
+<app-default-layout>
+  <p-toast></p-toast>
+
+  <!-- Loading Overlay -->
+  <div *ngIf="isLoading || loadingError" class="fixed inset-0 flex items-center justify-center bg-gray-800/40 backdrop-blur-sm z-50">
+    <div class="bg-white p-6 rounded-xl shadow-lg flex flex-col items-center">
+      <p-progressSpinner *ngIf="isLoading && !loadingError" strokeWidth="4" styleClass="w-16 h-16"></p-progressSpinner>
+      <span *ngIf="isLoading && !loadingError" class="mt-4 text-gray-600 font-medium">{{ 'report_associate.loading_reports' | translate }}</span>
+      <div *ngIf="loadingError" class="text-center">
+        <i class="pi pi-exclamation-triangle text-4xl text-red-500 mb-2"></i>
+        <p class="text-red-500 font-semibold">{{ 'report_associate.loading_error' | translate }}</p>
+        <p class="text-gray-600 text-sm mt-1 mb-4">{{ 'report_associate.loading_error_message' | translate }}</p>
+        <button class="px-4 py-2 bg-orange-500 text-white rounded-md hover:bg-orange-600 transition-colors" (click)="loadReports()">{{ 'common.retry' | translate }}</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="report-layout">
+    <!-- Main container with full width -->
+    <div style="width: 100%; margin: 0 auto; padding: 0 20px;">
+
+    <main class="report-container">
+      <header class="report-header">
+        <h1 class="text-2xl font-semibold text-gray-800 mb-4">{{ 'report_associate.title' | translate }}</h1>
+        <p class="welcome-text">{{ 'report_associate.subtitle' | translate }}</p>
+      </header>
+
+      <div class="filter-bar bg-white rounded-lg shadow-sm p-4 mb-5 flex flex-wrap items-center gap-4">
+        <p-iconField iconPosition="left" class="search-input p-fluid flex-grow md:flex-grow-0 md:w-72">
+          <p-inputIcon styleClass="pi pi-search" />
+          <input
+            type="text"
+            pInputText
+            [(ngModel)]="searchTerm"
+            (ngModelChange)="onSearchChange()"
+            class="hover:!border-orange-500 w-full"
+            placeholder="{{ 'report_associate.search_placeholder' | translate }}" />
+        </p-iconField>
+
+        <p-dropdown
+          [options]="statusOptions"
+          [(ngModel)]="selectedStatus"
+          (onChange)="onFilterChange()"
+          placeholder="{{ 'report_associate.all_status' | translate }}"
+          optionLabel="label"
+          optionValue="value"
+          styleClass="filter-dropdown md:w-60" />
+
+        <div class="flex-grow flex justify-end">
+          <p-button
+            label="{{ 'report_associate.create_rotation_request' | translate }}"
+            icon="pi pi-plus"
+            (click)="showCreateReportDialog()"
+            styleClass="p-button-warning create-button" />
+        </div>
+      </div>
+
+      <div class="report-grid grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5" *ngIf="displayedReports.length > 0; else noReports">
+        <div class="report-card bg-white rounded-lg shadow-sm overflow-hidden transition-all duration-200 hover:shadow-md" *ngFor="let report of displayedReports">
+          <div class="card-content p-5">
+            <h3 class="report-title text-lg font-semibold text-gray-800 mb-2">{{ report.title }}</h3>
+            <div class="report-type flex items-center text-gray-600 mb-3">
+              <i [class]="report.typeIcon || 'pi pi-file'" class="mr-2"></i>
+              <span>{{ report.type }}</span>
+            </div>
+            <p class="report-description text-gray-600 line-clamp-3 mb-4">{{ report.description }}</p>
+          </div>
+          <div class="card-footer flex justify-between items-center p-4 bg-gray-50 border-t border-gray-100">
+            <div class="report-date flex items-center text-sm text-gray-500">
+              <i class="pi pi-calendar mr-2"></i>
+              <span>{{ report.date }}</span>
+            </div>
+            <p-tag [value]="getTranslatedReportStatus(report.status)" [severity]="getStatusSeverity(report.status)" rounded="true"></p-tag>
+          </div>
+        </div>
+      </div>
+
+      <ng-template #noReports>
+        <div class="no-reports-message flex flex-col items-center justify-center py-16 px-4 bg-white rounded-lg shadow-sm">
+          <i class="pi pi-file-excel text-5xl text-gray-300 mb-4"></i>
+          <p class="text-xl text-gray-600 mb-2">{{ 'report_associate.no_reports_found' | translate }}</p>
+          <p class="text-gray-500">{{ 'report_associate.no_reports_message' | translate }}</p>
+        </div>
+      </ng-template>
+
+      <!-- Always show paginator, but only enable when we have records -->
+      <div style="display: flex; justify-content: flex-end; margin-top: 20px;">
+        <p-paginator
+          [rows]="rows"
+          [totalRecords]="totalRecords"
+          (onPageChange)="onPageChange($event)"
+          [rowsPerPageOptions]="[10, 20, 30, 50]"
+          [alwaysShow]="true">
+        </p-paginator>
+      </div>
+
+    </main>
+    <app-add-report *ngIf="displayCreateDialog" [displayCreateDialog]="displayCreateDialog" (cancelEvent)="hideCreateDialog()" (saveEvent)="saveNewReport($event)"></app-add-report>
+    </div>
+  </div>
+</app-default-layout>

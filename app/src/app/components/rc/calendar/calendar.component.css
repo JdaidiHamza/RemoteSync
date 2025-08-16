@@ -1,0 +1,288 @@
+/* src/app/rotation-schedule/rotation-schedule.component.css */
+
+/*
+ * Using :host ::ng-deep to override PrimeNG styles locally for this component.
+ * This pierces Angular's view encapsulation. Use with caution.
+ * Using standard CSS properties instead of @apply.
+ * Color values (rgb/hex) are based on default Tailwind colors - adjust if your theme differs.
+ */
+
+:root {
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  --transition-standard: all 0.3s ease;
+  --border-radius-sm: 6px;
+  --border-radius-md: 8px;
+  --border-radius-lg: 12px;
+}
+
+
+  /* Ensure dropdown panel items also look okay (optional styling) */
+  /* You might need to style .p-dropdown-panel .p-dropdown-item etc. if needed */
+  
+  
+  /* --- Ensure status indicator grid cells have consistent height --- */
+  :host ::ng-deep .grid .flex.justify-center.items-center {
+     min-height: 40px; /* Example fixed height */
+  }
+  
+  /* --- Calendar Navigation Buttons (Optional) --- */
+  :host ::ng-deep .p-button.p-button-text.p-button-secondary {
+      color: rgb(75 85 99); /* Equivalent to text-gray-600 */
+  }
+  :host ::ng-deep .p-button.p-button-text.p-button-secondary:not(.p-disabled):hover {
+      background-color: rgb(243 244 246 / 0.5); /* Equivalent to bg-gray-100 with some transparency */
+  }
+
+:host ::ng-deep .p-paginator .p-select .p-select-dropdown {
+  color:#6a7282 !important
+}
+:host ::ng-deep .p-paginator .p-select .p-select-label{
+    color:#6a7282 !important
+}
+
+    :host ::ng-deep .filterDropDown.p-select {
+    border: none !important;
+    background-color: var(--color-secondary);
+    font-family: Inter;
+    font-size: 14px;
+    width: 230px;
+    border-radius: var(--border-radius-sm) !important;
+    transition: var(--transition-standard);
+    box-shadow: var(--shadow-sm);
+  }
+  
+  :host ::ng-deep .filterDropDown.p-select:hover {
+    box-shadow: var(--shadow-md);
+  }
+    :host ::ng-deep .p-select.p-select-label {
+
+color: #6a7282 !important;
+
+
+
+  }
+ :host ::ng-deep .p-select .p-select-label.p-placeholder {
+
+color: #6a7282 !important;
+
+
+
+  }
+  /* Base styles for the switch slider */
+:host ::ng-deep .p-toggleswitch .p-toggleswitch-slider {
+    transition: background-color 0.2s ease-in-out;
+    /* Ensure size matches the visual if needed */
+ height:20px; 
+    width: 45px;  /* Adjust as needed */
+  }
+  /* Style the custom handle icon */
+  :host ::ng-deep .p-toggleswitch .p-toggleswitch-slider:before {
+      /* The default handle styling usually works, but you can adjust */
+      /* Ensure the icon inside is centered if needed */
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: red;
+      
+  }
+
+  
+  /* Style for 'On-site' status (Orange background) */
+  :host ::ng-deep .p-toggleswitch.status-on-site .p-toggleswitch-slider {
+    background-color: #FEF2F2; /* Lighter shade */
+    height: 20px;
+    width: 44px;
+    position: relative;
+    border-radius: var(--border-radius-lg);
+    transition: var(--transition-standard);
+    box-shadow: var(--shadow-sm);
+  }
+  
+  /* Ensure handle icon is visible on orange */
+  :host ::ng-deep .p-toggleswitch.status-on-site .p-toggleswitch-handle {
+    background-color: #FF9500 !important; /* Primary orange color */
+    height: 20px;
+    width: 20px;
+    right: 0;
+    border-radius: 50%;
+    box-shadow: 0 2px 4px rgba(249, 115, 22, 0.3);
+    transition: transform 0.2s ease;
+  }
+  
+  :host ::ng-deep .p-toggleswitch.status-on-site:hover .p-toggleswitch-slider {
+    box-shadow: var(--shadow-md);
+  }
+  
+  /* Style for 'Remote' status (Blue background) */
+  :host ::ng-deep .p-toggleswitch.status-remote .p-toggleswitch-slider {
+    background-color: #EFF6FF; /* Lighter blue */
+    height: 20px;
+    width: 44px;
+    position: relative;
+    border-radius: var(--border-radius-lg);
+    transition: var(--transition-standard);
+    box-shadow: var(--shadow-sm);
+  }
+  
+  /* Ensure handle icon is visible on blue */
+  :host ::ng-deep .p-toggleswitch.status-remote .p-toggleswitch-handle {
+    background-color: #3B82F6 !important;
+    height: 20px;
+    width: 20px;
+    left: 0;
+    border-radius: 50%;
+    box-shadow: 0 2px 4px rgba(59, 130, 246, 0.3);
+    transition: transform 0.2s ease;
+  }
+  
+  :host ::ng-deep .p-toggleswitch.status-remote:hover .p-toggleswitch-slider {
+    box-shadow: var(--shadow-md);
+  }
+  
+  /* Style for 'Off' status (Gray background) */
+  :host ::ng-deep .p-toggleswitch.status-off .p-toggleswitch-slider {
+    border-color: #E5E7EB;
+    background-color: #F9FAFB;
+    border-width: 1px;
+    height: 20px;
+    width: 44px;
+    position: relative;
+    border-radius: var(--border-radius-lg);
+    transition: var(--transition-standard);
+    box-shadow: var(--shadow-sm);
+  }
+  
+  /* Ensure handle icon is visible on gray */
+  :host ::ng-deep .p-toggleswitch.status-off .p-toggleswitch-handle {
+    background-color: #9CA3AF;
+    height: 18px;
+    width: 18px;
+    left: 30%;
+    top: 50%;
+    transform: translateY(-50%);
+    border-radius: 50%;
+    box-shadow: 0 2px 4px rgba(156, 163, 175, 0.3);
+    transition: transform 0.2s ease;
+  }
+  
+  :host ::ng-deep .p-toggleswitch.status-off:hover .p-toggleswitch-slider {
+    box-shadow: var(--shadow-md);
+  }
+  
+  
+  /* Optional: Adjust focus ring */
+  :host ::ng-deep .p-toggleswitch.p-focus .p-toggleswitch-slider {
+      box-shadow: 0 0 0 2px #ffffff, 0 0 0 4px rgba(59, 130, 246, 0.5); /* Default blue focus */
+  }
+  :host ::ng-deep .p-toggleswitch.status-on-site.p-focus .p-toggleswitch-slider {
+      box-shadow: 0 0 0 2px #ffffff, 0 0 0 4px rgba(249, 115, 22, 0.5); /* Orange focus */
+  }
+  :host ::ng-deep .p-toggleswitch.status-off.p-focus .p-toggleswitch-slider {
+      box-shadow: 0 0 0 2px #ffffff, 0 0 0 4px rgba(209, 213, 219, 0.7); /* Gray focus */
+  }
+
+  :host ::ng-deep .p-button-label {
+    font-family: Comfortaa !important;
+  }
+
+
+  :host ::ng-deep .p-autocomplete .p-inputtext {
+border: none !important;
+background-color: var(--color-secondary);
+font-family: Inter;
+font-size: 12px;
+border-radius: 4px !important;
+
+
+  }
+  /* --- Paginator Customization (Keep as before) --- */
+
+  :host ::ng-deep .p-iconfield .p-inputtext {
+    border: none !important;
+    background-color: var(--color-secondary);
+    font-family: Inter;
+    font-size: 14px;
+    box-shadow: var(--shadow-sm) !important;
+    border-radius: var(--border-radius-sm);
+    padding: 0.75rem 1rem;
+    transition: var(--transition-standard);
+  }
+  
+  :host ::ng-deep .p-iconfield .p-inputtext:hover {
+    box-shadow: var(--shadow-md) !important;
+  }
+  
+  :host ::ng-deep .p-iconfield .p-inputtext:focus {
+    box-shadow: 0 0 0 2px #ffffff, 0 0 0 4px rgba(249, 115, 22, 0.25) !important;
+    border-color: var(--color-primary);
+  }
+  :host ::ng-deep .p-autocomplete .p-inputtext:enabled:focus{
+    border: none !important;
+    background-color: var(--color-secondary) !important;
+    border-color:var(--color-secondary) !important;
+  box-shadow: none !important;
+    
+      }
+    
+
+  :host ::ng-deep .p-autocomplete .p-autocomplete-dropdown {
+    border: none !important;
+background-color: var(--color-secondary);
+color: #6a7282 !important;
+  }
+  :host ::ng-deep .p-icon {
+    width:  12px;
+    height: 12px;
+  }
+
+  :host ::ng-deep .viewButton.p-select  {
+    color: var(--color-primary) !important;
+    background-color:white;
+    border: 1px solid var(--color-primary) !important;
+  }
+  :host ::ng-deep .viewButton.p-select .p-select-label {
+    color: var(--color-primary) !important;
+    font-size: 14px;
+    padding: 7 5px;
+ 
+  }
+
+  :host ::ng-deep .viewButton.p-select .p-select-dropdown  {
+    color: var(--color-primary) !important;
+    font-size: 12px;
+  }
+  :host ::ng-deep .p-select   {
+    box-shadow: none !important;
+  }
+ 
+
+  :host ::ng-deep .p-autocomplete .p-autocomplete-option {
+
+    font-size: 12px;
+  }
+:host ::ng-deep .p-togglebutton-content{
+  font-size: 15px !important;
+  padding: 2px 10px !important;
+  border-radius: 4px;
+font-weight: 400;
+
+
+  font-family: inter;
+}
+:host ::ng-deep .p-selectbutton {
+  padding: 10px;
+
+}
+ :host ::ng-deep .p-togglebutton{
+      background: var(--color-gray-100);
+      border: 0;
+  padding: 4px 5px !important;
+}
+
+
+:host ::ng-deep .p-togglebutton-checked .p-togglebutton-content{
+background: var(--color-primary) !important;
+color: white;
+}

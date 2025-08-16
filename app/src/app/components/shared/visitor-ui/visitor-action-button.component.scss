@@ -1,0 +1,23 @@
+/* Visitor Action Button Styles */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 9px;
+  font-size: 1rem;
+  font-weight: 500;
+  border-radius: 0.5rem;
+  border: none;
+  color: #fff;
+  cursor: pointer;
+  transition: background 0.2s;
+  background: linear-gradient(to right, #FF6B2C, #FF9019);
+  background-color: #f97316;
+}
+.btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+.w-full {
+  width: 100%;
+}

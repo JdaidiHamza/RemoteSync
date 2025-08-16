@@ -1,0 +1,119 @@
+   <p-dialog
+        
+        [(visible)]="displayCreateProjectDialog"
+        [modal]="true"
+        [showHeader]="false"
+    [style]="{ width: '60vw' }" [breakpoints]="{'960px': '80vw', '1280px': '50vw'}"
+     styleClass="view-project-dialog rounded-xl shadow-lg overflow-hidden" 
+        [draggable]="false"
+        [resizable]="false"
+        (onHide)="onHideDialog()">
+           <div class="w-full bg-gradient-to-r from-orange-500 to-orange-600 rounded-t-xl flex justify-between items-center px-6 pt-5 pb-4 ">
+            <div class="flex items-center gap-3">
+                <div class="bg-white/10 backdrop-blur-sm p-2.5 rounded-lg">
+                    <i class="pi pi-folder-plus text-xl text-white"></i>
+                </div>
+                <h1 class="text-xl font-semibold text-white">{{ 'project_rc.toolbar.newProjectButton' | translate }}</h1>
+            </div>
+            <button type="button" (click)="onHideDialog()" class="p-2 hover:bg-white/10 rounded-full transition-colors">
+                <i class="pi pi-times text-white/80 hover:text-white"></i>
+            </button>
+        </div>
+      <div class="p-6 sm:p-8 bg-white flex flex-col gap-6  rounded-b-xl overflow-y-auto " style="max-height: 65vh;">
+            <!-- Title -->
+            <div class="flex flex-col">
+                <label for="projectTitle" class="mb-2 font-medium text-gray-700">{{ 'project_rc.form.title' | translate }}</label>
+                <div class="p-input-filled">
+                    <input id="projectTitle" type="text" pInputText [(ngModel)]="newProjectTitle" required autofocus
+                        placeholder="{{ 'project_rc.form.titlePlaceholder' | translate }}" class="p-2 rounded-lg w-full  border-gray-300 focus:border-orange-500 focus:ring focus:ring-orange-200 transition-all" />
+                </div>
+            </div>
+            <div class="flex flex-col">
+                <label for="projectLabel" class="mb-2 font-medium text-gray-700">{{ 'project_rc.form.label' | translate }}</label>
+                <div class="p-input-filled">
+                    <input id="projectLabel" type="text" pInputText [(ngModel)]="newProjectLabel" required
+                        placeholder="{{ 'project_rc.form.labelPlaceholder' | translate }}" class="p-2 rounded-lg w-full  border-gray-300 focus:border-orange-500 focus:ring focus:ring-orange-200 transition-all" />
+                </div>
+            </div>
+          
+            <div class="flex flex-col">
+                <label for="projectStatus" class="mb-2 font-medium text-gray-700">{{ 'project_rc.table.header.status' | translate }}</label>
+               
+                <p-dropdown
+                    id="projectStatus"
+                    [options]="projectStatusOptions"
+                    [(ngModel)]="newProjectStatus"
+                    [placeholder]="'project_rc.form.selectStatus' | translate"
+                    optionLabel="label"
+                    optionValue="value"
+                    styleClass="w-full rounded-lg "
+                    panelStyleClass="rounded-md shadow-md"
+                    required
+                    appendTo="body">
+                </p-dropdown>
+            </div>
+          
+            <!-- Members -->
+       
+            <!-- Dates -->
+            <div class="flex flex-col sm:flex-row gap-4">
+                <div class="field w-full sm:w-1/2">
+                    <label for="projectStartDate" class="mb-2 font-medium text-gray-700">{{ 'project_rc.form.startDate' | translate }}</label>
+                    <p-calendar
+                        id="projectStartDate"
+                        [(ngModel)]="newProjectStartDate"
+                        dateFormat="yy-mm-dd"
+                        dataType="string"
+                        [showIcon]="true"
+                     
+                        styleClass="w-full rounded-lg "
+                        panelStyleClass="rounded-md shadow-md"
+                        appendTo="body">
+                    </p-calendar>
+                </div>
+                <div class="field w-full sm:w-1/2">
+                    <label for="projectDeadline" class="mb-2 font-medium text-gray-700">{{ 'project_rc.form.endDate' | translate }}</label>
+                    <p-calendar
+                        id="projectDeadline"
+                        [(ngModel)]="newProjectDeadline"
+                        dateFormat="yy-mm-dd"
+                        dataType="string"
+               
+                        [showIcon]="true"
+                        styleClass="w-full rounded-lg "
+                        panelStyleClass="rounded-md shadow-md"
+                        appendTo="body">
+                    </p-calendar>
+                </div>
+            </div>
+            <!-- Client -->
+            <div class="flex w-full flex-col">
+                <label for="projectClient" class="mb-2 font-medium text-gray-700">{{ 'project_rc.table.header.client' | translate }}</label>
+                <p-autocomplete [(ngModel)]="selectedClient" appendTo="body" [dropdown]="true" 
+                    [placeholder]="'project_rc.form.clientPlaceholder' | translate"
+                    styleClass="w-full rounded-lg " 
+                    panelStyleClass="rounded-md shadow-md"
+                    [suggestions]="clients"
+                    (completeMethod)="searchClient($event)" />
+            </div>
+        </div>
+
+        <ng-template pTemplate="footer">
+            <div class="flex justify-end gap-3  ">
+                <p-button
+                    [label]="'project_rc.form.cancel' | translate"
+                    icon="pi pi-times"
+                    styleClass="p-button-text p-button-secondary"
+                    (click)="onHideDialog()">
+                </p-button>
+                <p-button
+                    [label]="'project_rc.form.save' | translate"
+                    icon="pi pi-check"
+                    styleClass="p-button-warning  hover:shadow-md transition-shadow"
+                    (click)="saveNewProject()"
+                    [disabled]="!newProjectTitle || !newProjectStatus || !newProjectLabel || !newProjectDeadline || !newProjectStartDate || !selectedClient">
+                </p-button>
+            </div>
+        </ng-template>
+
+    </p-dialog>

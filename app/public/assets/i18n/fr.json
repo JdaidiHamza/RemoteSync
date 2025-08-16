@@ -1,0 +1,789 @@
+{
+  "navigation": {
+    "dashboard": "Tableau de bord",
+    "project": "Projet",
+    "report": "Rapport",
+    "calendar": "Calendrier",
+    "notification": "Notification",
+    "notifications": "Notifications",
+    "settings": "Paramètres",
+    "signOut": "Déconnexion",
+    "profile": "Profil"
+  },
+  "login": {
+    "welcomeBack": "Bienvenue",
+    "signInToContinue": "Connectez-vous pour continuer sur RemoteSync",
+    "usernameOrEmail": "Nom d'utilisateur ou Email",
+    "enterUsernameOrEmail": "Entrez votre nom d'utilisateur ou email",
+    "password": "Mot de passe",
+    "enterPassword": "Entrez votre mot de passe",
+    "signIn": "Se connecter",
+    "forgotPassword": "Mot de passe oublié?",
+    "loginSuccessful": "Connexion réussie",
+    "welcomeBackUser": "Bienvenue, {{name}}!",
+    "loginFailed": "Échec de connexion",
+    "invalidCredentials": "Identifiants invalides. Veuillez réessayer.",
+    "enterValidCredentials": "Veuillez entrer un nom d'utilisateur ou email et mot de passe valides."
+  },
+  "forgotPassword": {
+    "title": "Mot de passe oublié?",
+    "subtitle": "Entrez votre adresse email et nous vous enverrons des instructions pour réinitialiser votre mot de passe",
+    "emailAddress": "Adresse email",
+    "enterEmail": "Entrez votre email",
+    "sendResetLink": "Envoyer le lien de réinitialisation",
+    "sending": "Envoi en cours...",
+    "backToLogin": "Retour à la connexion",
+    "resetLinkSent": "Lien de réinitialisation envoyé",
+    "checkYourEmail": "Veuillez vérifier votre email pour les instructions de réinitialisation de votre mot de passe.",
+    "resetLinkFailed": "Échec de l'envoi du lien",
+    "emailNotFound": "Email non trouvé. Veuillez réessayer.",
+    "enterValidEmail": "Veuillez entrer une adresse email valide."
+  },
+  "resetPassword": {
+    "title": "Définir votre nouveau mot de passe",
+    "subtitle": "Veuillez entrer votre nouveau mot de passe ci-dessous et le confirmer.",
+    "newPassword": "Nouveau mot de passe",
+    "enterNewPassword": "Entrez le nouveau mot de passe",
+    "confirmPassword": "Confirmer le nouveau mot de passe",
+    "confirmNewPassword": "Confirmez le nouveau mot de passe",
+    "passwordRequirements": "Le mot de passe doit comporter au moins 8 caractères et inclure des lettres majuscules, minuscules et des chiffres.",
+    "passwordsMismatch": "Les mots de passe ne correspondent pas.",
+    "updatePassword": "Mettre à jour le mot de passe",
+    "updating": "Mise à jour...",
+    "passwordUpdated": "Mot de passe mis à jour",
+    "passwordUpdateSuccess": "Votre mot de passe a été mis à jour avec succès !",
+    "passwordUpdateFailed": "Échec de la réinitialisation du mot de passe",
+    "invalidToken": "Jeton de réinitialisation invalide. Veuillez demander un nouveau lien de réinitialisation de mot de passe.",
+    "invalidLink": "Lien invalide",
+    "linkExpired": "Le lien de réinitialisation du mot de passe est invalide ou a expiré.",
+    "errorUpdatingPassword": "Erreur lors de la mise à jour du mot de passe",
+    "correctErrors": "Veuillez corriger les erreurs ci-dessous.",
+    "fillPasswordFields": "Veuillez remplir correctement les deux champs de mot de passe."
+  },
+  "branding": {
+    "trackPresence": "Suivez la présence de votre équipe",
+    "onSiteOrRemote": "Sur site ou à distance?",
+    "realTimeVisibility": "Visibilité en temps réel des rotations des consultants",
+    "stats": {
+      "clients": "500+ Clients",
+      "consultants": "10 000+ Consultants",
+      "planning": "98% Planification améliorée"
+    }
+  },
+  "report_rc": {
+    "title": "Rapports",
+    "subtitle": "Aperçu de tous les rapports et demandes de rotation",
+    "searchPlaceholder": "Rechercher des rapports...",
+    "dateRangePlaceholder": "Sélectionner une période",
+    "allStatus": "Tous les statuts",
+    "clear": "Effacer",
+    "viewReport": "Voir le rapport",
+    "noReportsMessage": "Aucun rapport à afficher.",
+    "summaryStats": {
+      "totalReports": "Rapports totaux:",
+      "accepted": "Terminés:",
+      "pending": "En attente:",
+      "opened": "En cours:",
+      "rejected": "Rejetés:"
+    },
+    "paginationSummary": "Affichage de {{start}} à {{end}} sur {{total}} rapports",
+    "statusTypes": {
+      "accepted": "Terminé",
+      "pending": "En attente",
+      "opened": "En cours",
+      "rejected": "Rejeté"
+    },
+    "viewDialog": {
+      "title": "Titre",
+      "date": "Date",
+      "status": "Statut",
+      "description": "Description",
+      "noDescription": "Aucune description disponible.",
+      "reject": "Rejeter",
+      "inProgress": "En cours",
+      "accept": "Accepter",
+      "rejectTooltip": "Marquer comme Rejeté",
+      "inProgressTooltip": "Marquer comme En cours",
+      "acceptTooltip": "Marquer comme Terminé"
+    },
+    "filters": {
+      "title": "Filtres",
+      "status": "Statut",
+      "dateRange": "Période",
+      "search": "Recherche"
+    },
+    "reportCard": {
+      "createdAt": "Créé le",
+      "createdBy": "Créé par"
+    },
+    "update": {
+      "success": "Rapport mis à jour avec succès",
+      "error": "Échec de la mise à jour du rapport"
+    }
+  },
+  "languages": {
+    "english": "Anglais",
+    "french": "Français",
+    "spanish": "Espagnol"
+  },
+  "common": {
+    "view_all": "Voir tout",
+    "retry": "Réessayer"
+  },
+  "days": {
+    "sunday_short": "Dim",
+    "monday_short": "Lun",
+    "tuesday_short": "Mar",
+    "wednesday_short": "Mer",
+    "thursday_short": "Jeu",
+    "friday_short": "Ven",
+    "saturday_short": "Sam"
+  },
+  "months": {
+    "january": "Janvier",
+    "february": "Février",
+    "march": "Mars",
+    "april": "Avril",
+    "may": "Mai",
+    "june": "Juin",
+    "july": "Juillet",
+    "august": "Août",
+    "september": "Septembre",
+    "october": "Octobre",
+    "november": "Novembre",
+    "december": "Décembre"
+  },
+  "dashboard_associate": {
+    "weeks":"Semaines",
+    "title": "Tableau de bord",
+    "welcome_message": "Bienvenue,",
+    "activity_overview": "Voici l'aperçu de votre dernière activité.",
+    "loading": "Chargement du tableau de bord...",
+    "loading_error": "Erreur de chargement",
+    "loading_error_message": "Impossible de charger les données du tableau de bord. Veuillez réessayer.",
+    "total_projects": "Projets totaux",
+    "on_site_weeks": "Semaines sur site",
+    "reports": "Rapports",
+    "current_project": "Projet actuel",
+    "progress": "Progression",
+    "client": "Client",
+    "timeline": "Chronologie",
+    "team_size": "Taille de l'équipe",
+    "previous_projects": "Projets précédents",
+    "project_name": "Nom du projet",
+    "duration": "Durée",
+    "status": "Statut",
+    "work_schedule": "Horaire de travail",
+    "recent_reports": "Rapports récents",
+    "no_reports_available": "Aucun rapport récent disponible",
+    "on_site_work_days": "Jours de travail sur site"
+  },
+  "project_associate": {
+    "title": "Mes Projets",
+    "subtitle": "Gérez et consultez tous vos projets assignés",
+    "loading_projects": "Chargement des projets...",
+    "loading_error": "Erreur de chargement",
+    "loading_error_message": "Impossible de charger les données des projets. Veuillez réessayer.",
+    "search_placeholder": "Rechercher par titre ou étiquette...",
+    "all_status": "Tous les statuts",
+    "all_clients": "Tous les clients",
+    "start_date": "Date de début",
+    "deadline": "Date limite",
+    "progress": "Progression",
+    "view_details": "Voir les détails",
+    "no_projects_found": "Aucun projet correspondant à vos critères.",
+    "loading_or_no_results": "Chargement des projets ou aucun résultat trouvé"
+  },
+  "report_associate": {
+    "title": "Rapports",
+    "subtitle": "Gérez et suivez toutes vos demandes de rotation et rapports",
+    "loading_reports": "Chargement des rapports...",
+    "loading_error": "Erreur de chargement",
+    "loading_error_message": "Impossible de charger les données des rapports. Veuillez réessayer.",
+    "search_placeholder": "Rechercher par titre...",
+    "all_status": "Tous les statuts",
+    "create_rotation_request": "Créer une demande de rotation",
+    "no_reports_found": "Aucun rapport trouvé",
+    "no_reports_message": "Aucun rapport correspondant à vos critères.",
+    "form_title": "Titre",
+    "form_report_type": "Type de rapport",
+    "select_report_type": "Sélectionnez un type de rapport",
+    "form_reason": "Raison",
+    "form_description": "Description",
+    "cancel": "Annuler",
+    "save": "Enregistrer"
+  },
+  "profile": {
+"update": {
+      "errorSummary": "Erreur",
+      "errorDetail": "Échec de la mise à jour du profil. Veuillez réessayer plus tard."
+    },
+    "load": {
+      "errorSummary": "Erreur",
+      "errorDetail": "Échec du chargement des données de profil. Veuillez réessayer plus tard."
+  
+  },
+    "title": "Mon Profil",
+    "subtitle": "Gérez vos informations personnelles et vos préférences de compte",
+    "complete": "complet",
+    "loading": "Chargement de votre profil...",
+    "privacy_notice": "Vos informations de profil peuvent être partagées avec les services  RemoteSync et les systèmes partenaires selon vos paramètres de confidentialité",
+    "personal_information": "Informations Personnelles",
+    "first_name": "Prénom",
+    "last_name": "Nom",
+    "username": "Nom d'utilisateur",
+    "contact_preferences": "Contact et Préférences",
+    "email": "E-mail",
+    "language": "Langue",
+    "phone_number": "Numéro de téléphone",
+    "save_changes": "Enregistrer les modifications",
+    "first_name_placeholder": "Entrez votre prénom",
+    "last_name_placeholder": "Entrez votre nom",
+    "username_placeholder": "Nom d'utilisateur",
+    "email_placeholder": "Adresse e-mail",
+    "language_placeholder": "Sélectionnez votre langue",
+    "phone_placeholder": "Entrez votre numéro de téléphone",
+    "phone_format_hint": "Format: {{format}} (indicatif pays avec espace, puis numéro)",
+    "phone_format_error": "Format de numéro de téléphone invalide. Format attendu: +CODE NUMERO (ex: {{example}})",
+    "update_success": "Profil mis à jour avec succès",
+    "last_updated": "Dernière mise à jour",
+    "days_ago": "jours",
+    "all_changes_saved": "Toutes les modifications seront enregistrées"
+  },
+
+  "calendar_associate": {
+    "title": "Calendrier",
+    "loading": "Chargement du calendrier...",
+    "loading_error": "Erreur de chargement",
+    "loading_error_message": "Impossible de charger les données du calendrier. Veuillez réessayer.",
+    "create_report": "Créer un rapport",
+    "week": "Semaine",
+    "month": "Mois",
+    "year": "Année",
+    "view_week": "Vue par semaine",
+    "view_month": "Vue par mois",
+    "view_year": "Vue par année",
+    "in_site": "Sur site",
+    "remote": "Télétravail",
+    "no_entry": "Aucune entrée",
+    "no_events": "Aucun événement",
+    "week_mostly_in_site": "Semaine: Principalement sur site",
+    "week_mostly_remote": "Semaine: Principalement en télétravail",
+    "edit_entry": "Modifier l'entrée pour",
+    "delete_entry": "Supprimer l'entrée",
+    "save_changes": "Enregistrer les modifications",
+    "cancel": "Annuler",
+    "note": "Note (Optionnel)",
+    "note_label": "Note:",
+    "note_placeholder": "Ajoutez des notes pertinentes...",
+    "today": "Aujourd'hui",
+    "current": "Actuel",
+    "monday": "Lundi",
+    "tuesday": "Mardi",
+    "wednesday": "Mercredi",
+    "thursday": "Jeudi",
+    "friday": "Vendredi",
+    "saturday": "Samedi",
+    "sunday": "Dimanche",
+    "january": "Janvier",
+    "february": "Février",
+    "march": "Mars",
+    "april": "Avril",
+    "may": "Mai",
+    "june": "Juin",
+    "july": "Juillet",
+    "august": "Août",
+    "september": "Septembre",
+    "october": "Octobre",
+    "november": "Novembre",
+    "december": "Décembre",
+    "sun": "Dim",
+    "mon": "Lun",
+    "tue": "Mar",
+    "wed": "Mer",
+    "thu": "Jeu",
+    "fri": "Ven",
+    "sat": "Sam",
+    "remote_type": "Télétravail",
+    "in_site_type": "Sur site"
+  },
+  "dashboard_rc": {
+    "activeProjects": "Projets Actifs",
+    "completedProjects": "Projets Terminés",
+    "siteStatisticsTitle": "Statistiques du Site",
+    "totalFactories": "Usines Totales",
+    "totalCapacity": "Capacité Totale",
+    "remoteWorkers": "Travailleurs à Distance",
+    "onsiteWorkers": "Travailleurs sur Site",
+    "highestDurationTitle": "Durée la Plus Longue",
+    "detailsLink": "Détails",
+    "notAvailable": "N/D",
+    "largestTeamTitle": "Plus Grande Équipe",
+    "membersSuffix": "membres",
+    "rcDashboardTitle": "Tableau de Bord RC",
+    "welcomeMessage": "Bienvenue, {{name}}",
+    "viewCalendarButton": "Voir le Calendrier",
+    "legend": {
+      "onsite": "Sur site",
+      "remote": "À distance",
+      "off": "Absent"
+    },
+    "table": {
+      "headerName": "Nom",
+      "paginationReport": "Affichage de {first} à {last} sur {totalRecords} projets",
+      "emptyMessage": "Aucun enregistrement trouvé."
+    },
+    "pendingRequests": {
+      "title": "Demandes en Attente",
+      "viewAllLink": "Voir Tout",
+      "noRequests": "Aucune demande en attente."
+    }
+  },
+  "project_rc": {
+    "title": "Projets",
+    "subtitle": "Aperçu de tous les projets actifs, à venir et terminés",
+    "paginationSummary": "Affichage de {{start}} à {{end}} sur {{total}} projets",
+    "summaryStats": {
+      "totalProjects": "Projets Totaux :",
+      "completed": "Terminés :",
+      "active": "Actifs :",
+      "inactive": "Inactifs :",
+      "cancelled": "Annulés :"
+    },
+    "toolbar": {
+      "searchProjectsPlaceholder": "Rechercher des projets...",
+      "searchClientPlaceholder": "Rechercher un client...",
+      "newProjectButton": "Nouveau Projet",
+      "clearSearchTooltip": "Effacer"
+    },
+    "form": {
+      "title": "Titre",
+      "titlePlaceholder": "Saisir le titre du projet",
+      "label": "Étiquette",
+      "labelPlaceholder": "Saisir l'étiquette du projet",
+      "selectStatus": "Sélectionner un statut",
+      "startDate": "Date de début",
+      "endDate": "Date de fin",
+      "clientPlaceholder": "Rechercher un client",
+      "cancel": "Annuler",
+      "save": "Enregistrer",
+      "update": "Mettre à jour",
+      "editProject": "Modifier le Projet",
+      "viewProject": "Voir le Projet",
+      "progress": "Progression",
+      "project_summary": "projet avec {{progress}}% de complétion."
+    },
+    "client": {
+      "name": "Nom",
+      "ice": "ICE",
+      "label": "Étiquette",
+      "email": "Email"
+    },
+    "table": {
+      "paginationReport": "Affichage de {first} à {last} sur {totalRecords} projets",
+      "title": "Projets",
+      "empty": "Aucun projet trouvé",
+      "search": "Rechercher des projets",
+      "header": {
+        "label": "Étiquette",
+        "projectName": "Nom du Projet",
+        "client": "Client",
+        "duration": "Durée",
+        "status": "Statut",
+        "actions": "Actions"
+      },
+      "actionsTooltip": {
+        "edit": "Modifier",
+        "view": "Voir",
+        "delete": "Supprimer"
+      },
+
+      "emptyMessage": "Aucun projet trouvé correspondant à vos critères de recherche.",
+      "loadingMessage": "Chargement des données des projets..."
+    },
+    "statusTypes": {
+      "active": "Actif",
+      "completed": "Terminé",
+      "inactive": "Inactif",
+      "cancelled": "Annulé",
+      "upcoming": "À venir"
+    },
+    "deleteConfirmation": {
+      "header": "Confirmer la suppression",
+      "message": "Êtes-vous sûr de vouloir supprimer le projet '{{title}}'?",
+      "accept": "Oui, supprimer",
+      "reject": "Non, le garder",
+      "success": "Projet supprimé",
+      "successDetail": "Le projet a été supprimé avec succès.",
+      "cancelled": "Opération de suppression annulée"
+    }
+  },
+  "calendar_rc": {
+    "title": "Calendrier de Rotation",
+    "search": "Rechercher",
+    "filters": {
+      "title": "Filtres",
+      "client": "Client",
+      "project": "Projet",
+      "factory": "Usine",
+      "subfactory": "Sous-usine",
+      "clear": "Effacer"
+    },
+    "buttons": {
+      "createRotation": "Créer une nouvelle rotation",
+      "save": "Enregistrer",
+      "cancel": "Annuler"
+    },
+    "viewSelector": {
+      "week" : "Semaine",
+      "day" : "Jour"
+    },
+    "grid": {
+      "userColumnHeader": "Utilisateur",
+      "userRole": "Consultant",
+      "noUsersFound": "Aucun utilisateur trouvé",
+      "tryDifferentFilters": "Essayez de modifier vos filtres"
+    },
+    "pendingChanges": "Modifications en attente",
+    "pendingChangesDescription": "Vous avez des modifications non enregistrées qui doivent être sauvegardées ou annulées.",
+    "legend": {
+      "title": "Légende",
+      "onSite": "Sur site",
+      "remote": "À distance",
+      "off": "Absent",
+      "today": "Aujourd'hui"
+    }
+  },
+  "rotation_rc": {
+    "modal": {
+      "title": "Créer une Rotation"
+    },
+    "form": {
+      "selectProject": "Sélectionner un Projet",
+      "selectProjectPlaceholder": "Sélectionner un projet",
+      "startDate": "Date de début",
+      "endDate": "Date de fin",
+      "selectCollaborators": "Sélectionner des Collaborateurs",
+      "collaboratorsPlaceholder": "Rechercher et ajouter des collaborateurs...",
+      "rotationPattern": "Modèle de Rotation",
+      "patternSummary": "{{weeks}} semaines à distance tous les {{period}} semaines",
+      "selectCustomDates": "Sélectionner des dates personnalisées"
+    },
+    "tabs": {
+      "automatic": "Rotation Automatique",
+      "custom": "Dates Personnalisées"
+    },
+    "buttons": {
+      "cancel": "Annuler",
+      "createRotation": "Créer la Rotation"
+    },
+    "validation": {
+      "projectRequired": "Le projet est requis.",
+      "collaboratorRequired": "Au moins un collaborateur est requis."
+    }
+  },
+  "reportPage": {
+    "headerTitle": "Rapports",
+    "searchPlaceholder": "Rechercher des rapports...",
+    "dateRangePlaceholder": "Sélectionner une plage de dates",
+    "statusDropdownPlaceholder": "Tous les statuts",
+    "statusDropdownDefaultText": "Tous les statuts",
+    "clearFiltersButton": "Effacer",
+    "viewReportButtonLabel": "Voir le rapport",
+    "noReportsMessage": "Aucun rapport à afficher.",
+    "paginationSummary": "Affichage de {{start}} à {{end}} sur {{total}} entrées"
+  },
+  "calendarPage": {
+    "header": {
+      "title": "Calendrier des rotations",
+      "breadcrumb": "Calendrier des rotations"
+    },
+    "mainContent": {
+      "title": "Calendrier des rotations"
+    },
+    "filters": {
+      "searchPlaceholder": "Rechercher",
+      "clientPlaceholder": "Client",
+      "projectPlaceholder": "Projet",
+      "factoryPlaceholder": "Usine",
+      "subFactoryPlaceholder": "Sous-usine",
+      "clearButton": "effacer"
+    },
+    "buttons": {
+      "createNewRotation": "Créer une nouvelle rotation",
+      "cancel": "Annuler",
+      "saveChanges": "Enregistrer les modifications"
+    },
+    "viewMode": {
+      "selectViewPlaceholder": "Sélectionner la vue",
+      "options": {
+        "month": "Mois",
+        "week": "Semaine",
+        "day": "Jour"
+      }
+    },
+    "grid": {
+      "headerUser": "Utilisateur",
+      "userRoleConsultant": "Consultant",
+      "noUsersFound": "Aucun utilisateur trouvé correspondant à vos critères."
+    },
+    "pendingChanges": {
+      "message": "Vous avez des modifications en attente qui doivent être enregistrées."
+    },
+    "legend": {
+      "onSite": "Sur site",
+      "remote": "À distance",
+      "offNoAssignment": "Absent (Pas d'affectation)"
+    }
+  },"viewProjectDialog": {
+    "sections": {
+      "label": {
+        "title": "Étiquette"
+      },
+      "client": {
+        "title": "Client",
+        "nameLabel": "nom :",
+        "iceLabel": "ICE :",
+        "clientLabel": "étiquette :",
+        "emailLabel": "e-mail :"
+      },
+      "duration": {
+        "title": "Durée"
+      },
+      "progress": {
+        "title": "Progression"
+      }
+    },
+     "status": {
+        "active": "Actif",
+        "completed": "Terminé",
+        "inactive": "Inactif",
+        "cancelled": "Annulé",
+        "upcoming": "À venir"
+    }
+  },
+
+  "createProjectDialog": {
+    "header": "Créer un nouveau projet",
+    "title": "Titre",
+    "label": "Étiquette",
+    "status": "Statut",
+    "selectStatusPlaceholder": "Sélectionner un statut",
+    "startDate": "Date de début",
+    "endDate": "Date de fin",
+    "client": "Client",
+    "clientPlaceholder": "Client",
+    "footer": {
+      "cancel": "Annuler",
+      "save": "Enregistrer"
+    }
+  },
+  "editProjectDialog": {
+    "header": "Modifier le Projet",
+    "title": "Titre",
+    "label": "Étiquette",
+    "status": "Statut",
+    "selectStatusPlaceholder": "Sélectionner un statut",
+    "startDate": "Date de début",
+    "endDate": "Date de fin",
+    "client": "Client",
+    "clientPlaceholder": "Client",
+    "footer": {
+      "cancel": "Annuler",
+      "update": "Mettre à jour"
+    }
+  },
+  "reportDetailDialog": {
+    "labels": {
+      "title": "Titre",
+      "date": "Date",
+      "status": "Statut",
+      "description": "Description"
+    },
+    "placeholders": {
+      "noDescription": "Aucune description disponible."
+    },
+    "statusTypes": {
+      "pending": "En attente",
+      "opened": "En cours",
+      "accepted": "Accepté",
+      "rejected": "Rejeté"
+    },
+    "footer": {
+      "rejectButton": "Rejeter",
+      "rejectTooltip": "Marquer comme rejeté",
+      "inProgressButton": "En cours",
+      "inProgressTooltip": "Marquer comme en cours",
+      "acceptButton": "Accepter",
+      "acceptTooltip": "Marquer comme accepté"
+    }
+  }
+, "createRotationDialog": {
+    "header": "Créer une Rotation",
+    "project": {
+      "label": "Sélectionner un Projet",
+      "placeholder": "Sélectionner un projet",
+      "validation": {
+        "required": "Le projet est requis."
+      }
+    },
+    "dates": {
+      "startLabel": "Date de Début",
+      "endLabel": "Date de Fin"
+    },
+    "collaborators": {
+      "label": "Sélectionner des Collaborateurs",
+      "placeholder": "Rechercher et ajouter des collaborateurs...",
+      "validation": {
+        "required": "Au moins un collaborateur est requis."
+      }
+    },
+    "rotationMode": {
+      "automatic": "Rotation Automatique",
+      "custom": "Dates Personnalisées"
+    },
+    "automaticRotation": {
+      "patternLabel": "Modèle de Rotation :",
+      "summary": "{{weeksValue}} semaines à distance toutes les {{periodValue}} semaines"
+    },
+    "customRotation": {
+      "label": "Sélectionner des dates personnalisées",
+      "selectionTypes": {
+        "remote": "À distance",
+        "onsite": "Sur site"
+      }
+    },
+    "footer": {
+      "cancel": "Annuler",
+      "create": "Créer la Rotation"
+    }
+  },
+  "notification_panel": {
+    "header": "Notifications",
+    "mark_all_as_read": "Marquer tout comme lu",
+    "empty_state": "Vous n'avez aucune notification.",
+    "view_calendar": "Voir le calendrier",
+    "view_report": "Voir le rapport",
+    "dismiss": "Rejeter",
+    "view_all": "Voir toutes les notifications"
+  
+}
+,
+"notification_page": {
+    "header": "Notifications",
+    "filters": {
+      "title": {
+        "label": "Titre",
+        "placeholder": "Rechercher par titre..."
+      },
+      "status": {
+        "label": "Statut",
+        "placeholder": "Sélectionner un statut"
+      },
+      "date": {
+        "label": "Créé le",
+        "placeholder": "Sélectionner une date"
+      },
+      "clear_button": "Effacer"
+    },
+    "tabs": {
+      "all": "Toutes",
+      "urgent": "Urgentes",
+      "important": "Importantes",
+      "normal": "Normales"
+    },
+     "status": {
+      "urgent": "Urgent",
+      "important": "Important",
+      "normal": "Normal",
+      "info": "Info",
+      "alert": "Alerte",
+      "request": "Requête"
+    },
+    "empty_states": {
+      "no_results_current_page": "Aucune notification sur cette page.",
+      "all": "Vous n'avez aucune notification.",
+      "urgent": "Vous n'avez aucune notification urgente.",
+      "important": "Vous n'avez aucune notification importante.",
+      "normal": "Vous n'avez aucune notification normale.",
+      "default": "Aucun élément à afficher."
+    },
+    "actions": {
+      "view_report": "Voir les rapports",
+      "view_calendar": "Voir le calendrier",
+      "dismiss": "Rejeter"
+    }
+  },  "time": {
+    "ago": {
+      "just_now": "Maintenent",
+      "minutes_one": "Il y a 1 minute",
+      "minutes_other": "Il y a {{count}} minutes",
+      "hours_one": "Il y a 1 heure",
+      "hours_other": "Il y a {{count}} heures",
+      "days_one": "Il y a 1 jour",
+      "days_other": "Il y a {{count}} jours"
+    }
+  },"report": {
+    "create": {
+      "successSummary": "Rapport Créé",
+      "successDetail": "Votre rapport a été soumis avec succès",
+      "errorSummary": "Erreur",
+      "errorDetail": "Échec de la création du rapport. Veuillez réessayer."
+    },
+    "loading": {  
+      "errorSummary": "Erreur de chargement",
+      "errorDetail": "Les rapports n'ont pas pu être chargés. Veuillez réessayer plus tard."
+    }
+  },
+"error": {"validation": {
+      "summary": "Erreur de Validation",
+      "detail": "Veuillez vérifier tous les champs requis"
+    },
+    "unexpected": {
+      "summary": "Erreur Inattendue",
+      "detail": "Une erreur inattendue s'est produite. Veuillez réessayer plus tard."
+    }
+  }, "rotation": {
+    "create": {
+      "successSummary": "Rotation créée avec succès",
+      "failureSummary": "Échec de la création de la rotation. Veuillez réessayer."
+    },
+    "update": {
+      "failureSummary": "Échec de la mise à jour",
+      "failureDetailDefault": "Échec de la mise à jour du statut de rotation",
+      "genericErrorSummary": "Échec de la mise à jour",
+      "genericErrorDetail": "Une erreur est survenue lors de la mise à jour du statut de rotation"
+    }
+  },"calendar": {
+    "load": {
+      "errorSummary": "Erreur",
+      "errorDetail": "Échec du chargement des données du calendrier."
+    }
+  },"changes": {
+    "pending": {
+      "summary": "Modification en attente",
+      "detail": "Cliquez sur le bouton Enregistrer les modifications pour appliquer vos mises à jour"
+    }, "no_changes": {
+      "summary": "Aucune modification",
+      "detail": "Aucune modification à enregistrer"
+    },
+    "saved": {
+      "summary": "Modifications Enregistrées",
+      "detail": "Horaires de rotation mis à jour avec succès pour {{count}} utilisateur(s)"
+    }, "cancelled": {
+      "summary": "Modifications Annulées",
+      "detail": "Toutes les modifications en attente ont été annulées"
+    },
+    "discarded": {
+      "summary": "Annulé",
+      "detail": "Les modifications ont été annulées."
+    }
+  }, "project": {
+    "add": {
+      "successSummary": "Projet ajouté avec succès"
+    },
+    "update": {
+      "successSummary": "Projet mis à jour avec succès"
+    }
+  }
+}
